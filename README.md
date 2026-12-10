@@ -58,7 +58,7 @@
 **DevOps & Cloud**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,vercel,aws,linux&perline=10" alt="DevOps" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,vercel&perline=10" alt="DevOps" />
   <br/>
   <img src="https://img.shields.io/badge/Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white" alt="Rancher" />
   <img src="https://img.shields.io/badge/GHCR-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Container Registry" />
@@ -78,7 +78,7 @@
 **Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,notion,windows&perline=10" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,notion,windows,linux&perline=10" alt="Tools" />
   <br/>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
 </p>
