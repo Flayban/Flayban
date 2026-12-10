@@ -49,8 +49,9 @@
 **Databases & Data**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres&perline=10" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,firebase&perline=10" alt="Databases" />
   <br/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
   <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
 </p>
@@ -81,12 +82,14 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,notion,windows,linux&perline=10" alt="Tools" />
   <br/>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Facebook_for_Developers-0866FF?style=flat-square&logo=facebook&logoColor=white" alt="Facebook for Developers" />
+  <img src="https://img.shields.io/badge/Google_Search_Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white" alt="Google Search Console" />
 </p>
 
 <details>
   <summary><b>🧰 Also worked with</b></summary>
   <br/>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,java,c,androidstudio,qt,unity,firebase,mongodb,mysql,sqlite,tensorflow,ps,heroku&perline=10" alt="Also worked with" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,java,c,androidstudio,qt,unity,tensorflow,ps,heroku&perline=10" alt="Also worked with" />
 </details>
 
 ---
